@@ -1,10 +1,11 @@
 {
     "compilerOptions": {
       "strict": true,
-      "module": "commonjs",
+      "module": "nodenext",
       "target": "es2015",
-      "moduleResolution": "node",
+      "moduleResolution": "nodenext",
       "declaration": true,
+      "rootDir": "./src",
       "outDir": "./dist"
     },
     "include": ["./src"]
